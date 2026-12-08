@@ -1,11 +1,5 @@
-## 2014-scimp-curriculum
+# Update on informatics in the nMRCGP curriculum
 
-SCIMP 2014 presentation on RCGP Curriculum
-presentation uses the open source javascript framework Reveal.js as opposed to a more traditional powerpoint type file.
+The deck has moved to [slides.marcusbaw.com](https://slides.marcusbaw.com/2014-scimp-curriculum/). See its [talk page](https://marcusbaw.com/presentations/2014/scimp-curriculum/).
 
-## Usage
-
-- download the .zip archive to a folder on your computer.
-- unpack the archive
-- navigate to scimp_curriculum/
-- open index.html (should automatically open in a browser)
+[Current source](https://github.com/pacharanero/presentations/tree/live/2014-scimp-curriculum).
